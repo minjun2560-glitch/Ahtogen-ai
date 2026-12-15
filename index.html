@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101326">
+<meta name="description" content="중고거래 판매글, 쇼츠 대본, SNS 홍보 문구, 상품 설명과 블로그 초안을 무료로 만드는 콘텐츠 제작 도구 AUTOGEN AI.">
+<meta property="og:title" content="AUTOGEN AI - 무료 콘텐츠 제작소">
+<meta property="og:description" content="아이디어를 빠르게 콘텐츠 초안으로 바꿔보세요.">
+<title>AUTOGEN AI — 무료 콘텐츠 제작소</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#141b30;--panel2:#1b2540;--line:#303b5d;--text:#f4f6ff;--muted:#aab4d0;--purple:#9b8cff;--mint:#58dfc0;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#29234f 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.6 system-ui,-apple-system,"Apple SD Gothic Neo",sans-serif}
+button,input,textarea,select{font:inherit}button{cursor:pointer}a{color:var(--mint)}.wrap{max-width:1160px;margin:auto;padding:22px}
+header{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:10px 0 24px}.brand{font-weight:950;letter-spacing:.08em;font-size:21px}.brand span{color:var(--mint)}.top-actions{display:flex;gap:8px;align-items:center}.chip{border:1px solid var(--line);border-radius:99px;padding:6px 11px;color:#d3daf2;font-size:12px}
+.hero{text-align:center;padding:36px 0 26px}.eyebrow{color:var(--mint);font-weight:800;font-size:12px;letter-spacing:.16em}.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.12;margin:12px 0}.grad{background:linear-gradient(90deg,#b4a7ff,#5ce8c8);color:transparent;background-clip:text}.hero p{max-width:650px;margin:auto;color:var(--muted)}
+.ad{min-height:76px;border:1px dashed #465273;border-radius:13px;display:flex;align-items:center;justify-content:center;text-align:center;color:#8591b3;font-size:12px;margin:22px 0;padding:12px}
+.layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:18px}.sidebar,.workspace,.panel{background:rgba(20,27,48,.94);border:1px solid var(--line);border-radius:var(--radius)}.sidebar{padding:13px;height:max-content;position:sticky;top:12px}.side-title{font-size:12px;color:var(--muted);padding:8px 10px}.tool{width:100%;border:0;background:transparent;color:#dce2f7;text-align:left;padding:11px;border-radius:12px;display:flex;gap:10px;align-items:center}.tool:hover,.tool.active{background:var(--panel2);color:white}.ico{width:25px;font-size:18px}.workspace{padding:24px;min-width:0}.workspace h2{margin:0;font-size:23px}.sub{color:var(--muted);margin:4px 0 20px;font-size:13px}
+.field{margin:14px 0}.field label{display:block;font-size:13px;color:#dce2f7;margin-bottom:7px}.field input,.field textarea,.field select{width:100%;background:#0d1428;border:1px solid #354263;border-radius:11px;color:white;padding:12px;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--purple);box-shadow:0 0 0 3px #9b8cff22}textarea{min-height:105px;resize:vertical}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.btn{border:1px solid var(--line);border-radius:11px;background:#1a2440;color:#eef1ff;padding:10px 13px}.btn:hover{filter:brightness(1.15)}.primary{border:0;border-radius:12px;background:linear-gradient(100deg,#a294ff,#5ce0c0);color:#08101d;font-weight:900;padding:14px 18px;width:100%;margin-top:8px}.primary:hover{filter:brightness(1.07)}.notice{font-size:12px;color:#9aa6c7;margin-top:10px}
+.result{margin-top:20px;background:#0d1428;border:1px solid #354263;border-radius:14px;padding:16px;display:none}.result-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.result pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.8 system-ui,sans-serif;color:#edf0ff;margin:14px 0}.result-actions{display:flex;gap:7px;flex-wrap:wrap}.stats{display:flex;gap:12px;color:var(--muted);font-size:12px;flex-wrap:wrap}
+.below{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}.panel{padding:18px}.panel h3{margin:0 0 10px;font-size:16px}.history-list{display:grid;gap:8px;max-height:330px;overflow:auto}.history-item{border:1px solid var(--line);border-radius:11px;padding:10px;background:#10182d}.history-item button{margin:5px 5px 0 0}.history-title{font-size:13px;font-weight:750;overflow-wrap:anywhere}.history-meta{font-size:11px;color:var(--muted)}.empty{color:var(--muted);font-size:13px;padding:12px 0}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:22px 0}.feature{background:rgba(20,27,48,.9);border:1px solid var(--line);border-radius:15px;padding:17px}.feature b{display:block;margin:6px 0}.feature p,.info p,.info li{font-size:13px;color:var(--muted)}.info{padding:20px;margin:16px 0;background:rgba(20,27,48,.9);border:1px solid var(--line);border-radius:15px}.info h3{margin:0 0 8px}.footer{text-align:center;color:#8792b1;font-size:12px;padding:22px 0 40px}.footer a{margin:0 6px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#e9fff8;color:#081b18;padding:10px 16px;border-radius:99px;font-weight:800;font-size:13px;box-shadow:0 8px 30px #0007;opacity:0;pointer-events:none;transition:.2s;z-index:5}.toast.show{opacity:1}.hidden{display:none!important}
+@media(max-width:780px){.wrap{padding:15px}.layout{grid-template-columns:1fr}.sidebar{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.side-title{grid-column:1/-1}.workspace{padding:17px}.features{grid-template-columns:1fr}.below{grid-template-columns:1fr}.two{grid-template-columns:1fr}.hero{padding:24px 0}.top-actions .chip{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand">AUTO<span>GEN</span> AI</div><div class="top-actions"><span class="chip">FREE CONTENT STUDIO</span><span class="chip" id="savedCount">저장 0개</span></div></header>
+<section class="hero"><div class="eyebrow">CREATE FASTER · START FOR FREE</div><h1>아이디어를 콘텐츠로,<br><span class="grad">빠르게 완성.</span></h1><p>판매글부터 쇼츠 대본까지. 필요한 정보를 입력하고 목적에 맞는 콘텐츠 초안을 만들어 보세요.</p></section>
+<div class="ad" aria-label="광고 영역">광고 영역 · 광고 네트워크 승인 후 제공받은 광고 코드를 삽입하세요</div>
+<main class="layout">
+<aside class="sidebar" aria-label="콘텐츠 도구"><div class="side-title">콘텐츠 도구</div>
+<button class="tool active" data-kind="market"><span class="ico">🛍️</span>중고거래 판매글</button>
+<button class="tool" data-kind="shorts"><span class="ico">🎬</span>쇼츠 대본</button>
+<button class="tool" data-kind="sns"><span class="ico">📱</span>SNS 홍보 문구</button>
+<button class="tool" data-kind="product"><span class="ico">📦</span>상품 설명</button>
+<button class="tool" data-kind="blog"><span class="ico">✍️</span>블로그 초안</button>
+</aside>
+<section class="workspace">
+<h2 id="toolTitle">중고거래 판매글 만들기</h2><p class="sub" id="toolDesc">상품 정보를 입력하면 자연스러운 판매글 초안을 구성합니다.</p>
+<div class="field"><label for="topic">상품명 / 주제 *</label><input id="topic" maxlength="100" placeholder="예: 나이키 바람막이, 봄철 러닝 준비"></div>
+<div class="two"><div class="field"><label for="audience">대상 / 구매자</label><input id="audience" maxlength="100" placeholder="예: 러닝 입문자"></div><div class="field"><label for="tone">문체</label><select id="tone"><option value="friendly">친근하고 자연스럽게</option><option value="pro">깔끔하고 전문적으로</option><option value="impact">짧고 임팩트 있게</option><option value="fun">재미있고 활기차게</option></select></div></div>
+<div class="field" id="detailsField"><label for="details">특징 / 포함할 정보</label><textarea id="details" maxlength="1200" placeholder="예: 사이즈 100, 상태 좋음, 실착 3회, 직거래 가능"></textarea></div>
+<div class="two"><div class="field"><label for="length">분량</label><select id="length"><option value="short">짧게</option><option value="medium" selected>보통</option><option value="long">자세하게</option></select></div><div class="field"><label for="keyword">필수 키워드 (선택)</label><input id="keyword" maxlength="100" placeholder="예: 가성비, 새상품급"></div></div>
+<button class="primary" id="generate">✨ 콘텐츠 초안 만들기</button>
+<div class="notice">현재 버전은 외부 AI API 없이 브라우저에서 작동하는 템플릿 기반 초안 생성기입니다. 결과를 사실에 맞게 수정해 사용하세요.</div>
+<div class="result" id="result" aria-live="polite"><div class="result-head"><b>생성된 콘텐츠</b><div class="result-actions"><button class="btn" id="copy">복사</button><button class="btn" id="download">TXT 저장</button><button class="btn" id="favorite">☆ 즐겨찾기</button></div></div><pre id="output"></pre><div class="stats"><span id="charCount">0자</span><span id="wordCount">0줄</span><span id="copyMsg">초안이 생성됐어요.</span></div></div>
+</section></main>
+<div class="ad">광고 영역 · 본문 하단 광고 자리</div>
+<section class="below">
+<section class="panel"><h3>🕘 최근 생성 기록</h3><div class="history-list" id="history"><div class="empty">아직 생성 기록이 없습니다.</div></div><button class="btn" id="clearHistory">기록 전체 삭제</button></section>
+<section class="panel"><h3>⭐ 즐겨찾기</h3><div class="history-list" id="favorites"><div class="empty">즐겨찾기한 콘텐츠가 없습니다.</div></div></section>
+</section>
+<section class="features"><article class="feature"><div>⚡</div><b>빠른 초안 생성</b><p>반복적인 글쓰기의 시작 시간을 줄여 줍니다.</p></article><article class="feature"><div>🧩</div><b>다양한 콘텐츠 유형</b><p>판매글, 쇼츠, SNS, 상품 소개, 블로그 초안을 지원합니다.</p></article><article class="feature"><div>🔒</div><b>브라우저 내 처리</b><p>입력 내용과 기록은 이 기기의 브라우저 저장공간에 보관됩니다.</p></article></section>
+<section class="info"><h3>서비스 안내</h3><p>AUTOGEN AI는 콘텐츠 작성을 돕는 무료 초안 생성 도구입니다. 현재 버전은 생성형 AI 모델을 호출하지 않고 문장 템플릿을 조합합니다. 결과물의 사실관계, 저작권, 광고·플랫폼 정책을 확인한 뒤 사용하세요. 판매 성과·조회수·수익을 보장하지 않습니다.</p><p>광고를 게시하기 전에는 실제 운영자 정보, 개인정보처리방침, 이용약관, 문의 방법을 확인하고 광고 플랫폼의 심사 및 정책을 준수해야 합니다.</p></section>
+<footer class="footer">© 2026 AUTOGEN AI · <a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a></footer>
+</div><div class="toast" id="toast" role="status"></div>
+<script>
+const configs={
+ market:{title:'중고거래 판매글 만들기',desc:'상품 정보와 거래 조건을 보기 좋게 정리합니다.',label:'상품 특징 / 상태 / 가격 / 거래 방법',placeholder:'예: 사이즈 100, 상태 좋음, 실착 3회, 직거래 가능'},
+ shorts:{title:'유튜브 쇼츠 대본 만들기',desc:'짧은 영상의 후킹, 핵심 흐름, 마무리를 구성합니다.',label:'영상에 담을 정보 / 핵심 포인트',placeholder:'예: 초보 러너가 흔히 하는 실수 3가지'},
+ sns:{title:'SNS 홍보 문구 만들기',desc:'게시물에 사용할 소개 문구와 행동 유도 문장을 만듭니다.',label:'제품 특징 / 행사 내용 / 전달할 메시지',placeholder:'예: 신제품 출시, 무료 배송, 이번 주까지'},
+ product:{title:'상품 설명 만들기',desc:'특징과 구매 전 확인 사항을 읽기 쉽게 정리합니다.',label:'상품 정보 / 기능 / 소재 / 주의사항',placeholder:'예: 가벼운 소재, 수납 공간 3개, 생활 방수'},
+ blog:{title:'블로그 글 초안 만들기',desc:'주제에 맞는 제목과 소제목 중심의 글 구조를 만듭니다.',label:'포함할 내용 / 경험 / 참고 사항',placeholder:'예: 실제 사용 경험, 장단점, 선택 기준'}
+};
+const $=id=>document.getElementById(id);let kind='market',currentText='',currentItem=null;
+const read=(key)=>{try{return JSON.parse(localStorage.getItem('autogen_'+key)||'[]')}catch{return []}};
+const write=(key,val)=>{try{localStorage.setItem('autogen_'+key,JSON.stringify(val))}catch{toast('저장 공간이 부족해요. 기록을 정리해 주세요.')}};
+function toast(msg){$('toast').textContent=msg;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),1900)}
+document.querySelectorAll('.tool').forEach(btn=>btn.addEventListener('click',()=>{kind=btn.dataset.kind;document.querySelectorAll('.tool').forEach(x=>x.classList.toggle('active',x===btn));$('toolTitle').textContent=configs[kind].title;$('toolDesc').textContent=configs[kind].desc;$('detailsField').querySelector('label').textContent=configs[kind].label;$('details').placeholder=configs[kind].placeholder;$('result').style.display='none'}));
+function build(){
+ const topic=$('topic').value.trim(),aud=$('audience').value.trim(),details=$('details').value.trim(),tone=$('tone').value,kw=$('keyword').value.trim(),len=$('length').value;
+ if(!topic){$('topic').focus();toast('상품명 또는 주제를 입력해 주세요.');return}
+ const intro={friendly:'필요한 정보만 보기 쉽게 정리해 봤어요.',pro:'핵심 정보를 중심으로 정리했습니다.',impact:'핵심만 빠르게 확인해 보세요!',fun:'이런 콘텐츠 찾고 계셨나요? 👀'}[tone];
+ const extra=details||'세부 정보는 실제 내용에 맞게 추가해 주세요.';
+ const audience=aud?`대상: ${aud}`:'관심 있는 분들을 위한 정보';
+ const tags=kw?'\n\n'+kw.split(/[,\s]+/).filter(Boolean).map(x=>'#'+x.replace(/^#/,'')).join(' '):'';
+ let out='';
+ if(kind==='market')out=`[${topic}] 판매합니다\n\n${intro}\n\n• 상품명: ${topic}\n• 상품 정보: ${extra}\n• 거래 안내: 거래 방법과 가능 지역을 문의해 주세요.\n\n관심 있으시면 편하게 연락 주세요. 추가 사진이나 궁금한 점도 답변드리겠습니다.\n실제 상태와 구성품을 확인한 뒤 거래해 주세요.${tags}`;
+ if(kind==='shorts')out=`[쇼츠 제목] ${topic}\n\n[0~3초 · 후킹]\n“${topic}, 알고 보면 놓치기 쉬운 포인트가 있습니다!”\n\n[3~15초 · 핵심 내용]\n오늘 소개할 내용은 ${topic}입니다.\n${extra}\n\n[15~25초 · 정리]\n핵심은 내 상황에 맞는 정보를 확인하고 직접 비교하는 것입니다.\n\n[마무리]\n도움이 됐다면 저장하고 다음 콘텐츠도 확인해 주세요.${len==='short'?'':'\n\n[촬영 메모]\n핵심 키워드를 자막으로 표시하고, 중요한 부분은 예시 화면을 넣어 주세요.'}${tags}`;
+ if(kind==='sns')out=`${topic} ✨\n\n${intro}\n${extra}\n\n${audience} 준비했어요.\n궁금한 점은 댓글이나 메시지로 문의해 주세요!\n\n자세한 내용은 프로필 또는 안내 페이지에서 확인해 주세요.${tags}`;
+ if(kind==='product')out=`${topic} | 상품 소개\n\n${intro}\n\n■ 상품 특징\n${extra}\n\n■ 이런 분께 추천\n${audience}에게 적합한지 사용 목적과 조건을 확인해 보세요.\n\n■ 구매 전 확인 사항\n사이즈, 구성품, 호환 여부, 사용 환경 및 교환·반품 조건을 확인해 주세요.\n\n※ 실제 상품 사양과 일치하는 내용만 게시하세요.${tags}`;
+ if(kind==='blog')out=`# ${topic}\n\n## 먼저 알아볼 내용\n${topic}에 대해 알아보기 전에 목적과 상황을 정리해 보겠습니다.\n\n## 핵심 포인트\n${extra}\n\n## 확인하면 좋은 기준\n- 자신의 상황과 목적에 맞는지\n- 비용과 장단점은 무엇인지\n- 공식 자료와 실제 사용 경험이 일치하는지\n\n## 마무리\n${topic}을 선택하거나 활용할 때는 여러 정보를 비교하고 본인에게 맞는 기준으로 판단하는 것이 중요합니다.\n\n※ 초안에 실제 경험과 신뢰할 수 있는 자료를 추가해 완성해 주세요.${tags}`;
+ if(len==='short'&&out.length>420)out=out.slice(0,410)+'…';
+ if(len==='long')out+='\n\n[추가 작성 제안]\n실제 사례, 구체적인 수치, 사용 전후 차이, 자주 묻는 질문을 추가하면 독자에게 더 유용한 콘텐츠가 됩니다.';
+ currentText=out;currentItem={id:Date.now(),kind,title:topic,text:out,date:new Date().toLocaleString('ko-KR')};
+ $('output').textContent=out;$('charCount').textContent=out.length+'자';$('wordCount').textContent=out.split('\n').filter(Boolean).length+'줄';$('copyMsg').textContent='초안이 생성됐어요. 사실관계를 확인해 주세요.';$('result').style.display='block';
+ const hist=read('history');hist.unshift(currentItem);write('history',hist.slice(0,30));renderLists();$('result').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function renderLists(){
+ const hist=read('history'),favs=read('favorites');$('savedCount').textContent=`저장 ${hist.length}개`;
+ const draw=(items,target,empty)=>{const el=$(target);el.innerHTML='';if(!items.length){el.innerHTML=`<div class="empty">${empty}</div>`;return}
+ items.forEach(item=>{const div=document.createElement('div');div.className='history-item';const title=document.createElement('div');title.className='history-title';title.textContent=item.title;const meta=document.createElement('div');meta.className='history-meta';meta.textContent=(configs[item.kind]?.title||'콘텐츠')+' · '+item.date;const open=document.createElement('button');open.className='btn';open.textContent='불러오기';open.onclick=()=>{currentText=item.text;currentItem=item;$('output').textContent=item.text;$('charCount').textContent=item.text.length+'자';$('wordCount').textContent=item.text.split('\n').filter(Boolean).length+'줄';$('result').style.display='block';$('result').scrollIntoView({behavior:'smooth'})};div.append(title,meta,open);el.append(div)})};
+ draw(hist,'history','아직 생성 기록이 없습니다.');draw(favs,'favorites','즐겨찾기한 콘텐츠가 없습니다.');
+}
+$('generate').addEventListener('click',build);
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(currentText);toast('콘텐츠를 복사했어요!')}catch{toast('복사 권한이 없어요. 결과를 길게 눌러 복사해 주세요.')}});
+$('download').addEventListener('click',()=>{if(!currentText)return;const blob=new Blob([currentText],{type:'text/plain;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='autogen-content.txt';a.click();URL.revokeObjectURL(url);toast('TXT 파일을 저장했어요!')});
+$('favorite').addEventListener('click',()=>{if(!currentItem)return;const favs=read('favorites');if(favs.some(x=>x.id===currentItem.id)){toast('이미 즐겨찾기에 있어요.');return}favs.unshift(currentItem);write('favorites',favs.slice(0,50));renderLists();toast('즐겨찾기에 저장했어요!')});
+$('clearHistory').addEventListener('click',()=>{if(confirm('최근 생성 기록을 모두 삭제할까요?')){write('history',[]);renderLists();toast('기록을 삭제했어요.')}});
+renderLists();
+</script>
+</body></html>
